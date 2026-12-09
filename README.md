@@ -42,3 +42,19 @@ The Restaurant Management module allows restaurant owners to manage their restau
 4. Manage Restaurant Information
 5. View Restaurant Orders
 6. Activate or Deactivate Restaurants
+
+
+
+## Food Menu Management Module
+
+This module allows restaurant owners to manage food items and their menus.
+
+### Features
+
+1. Add New Food Items
+2. Update Food Details
+3. Delete Food Items
+4. Set Food Prices
+5. Upload Food Images
+6. Manage Food Categories
+7. Mark Food Items as Available or Unavailable
