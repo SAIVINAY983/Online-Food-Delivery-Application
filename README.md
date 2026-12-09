@@ -28,3 +28,17 @@ To develop an online food delivery application that allows customers to browse r
 - Order Management
 - Payment Management
 - Delivery Management
+
+
+## Restaurant Management Module
+
+The Restaurant Management module allows restaurant owners to manage their restaurants on the platform.
+
+### Features
+
+1. Restaurant Registration
+2. Restaurant Login
+3. Update Restaurant Details
+4. Manage Restaurant Information
+5. View Restaurant Orders
+6. Activate or Deactivate Restaurants
